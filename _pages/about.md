@@ -19,7 +19,7 @@ Internship
 ======
 * 09/2026 - present: Research Internship
   * [Zoooo Team, Banana Lab](https://zoooo.ai/)
-  * Duties included: Research on Social World Models. Developed Zoooo-WM.
+  * Duties included: Research on Social World Models. Developed [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM).
 * 01/2025 - 08/2025: Remote Research Internship
   * VVAI Lab, [Texas A&M University](https://www.tamu.edu/)
   * Supervisor: Prof. [Wai Tong](https://wtong2017.github.io/)
