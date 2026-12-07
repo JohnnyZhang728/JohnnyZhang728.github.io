@@ -33,6 +33,7 @@ Internship
 Activities
 ======
 * Co-Chair and Curator for [HKUST AI Film Festival](https://cveu.github.io/event/hkustfilm2026.html)
+* Course Presenter of SIGGRAPH Asia 2026
 * Reviewer of CVPR, ECCV, SIGGRAPH Asia
 * Market Guest of the 20th [FIRST International Film Festival](https://www.firstfilm.org.cn/en/)
 * 1st Trainee of Digital Theatre Program Training Camp of the Beijing International Youth Theatre Festival, [National Theater of China](http://www.ntcc.com.cn/)
