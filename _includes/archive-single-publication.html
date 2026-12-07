@@ -47,7 +47,12 @@
               {% endif %}
             {% endif %}
             {% if post.venue %}
-              <br>{{ post.venue }}, 
+              <br>
+              {% if post.technical_report %}
+                <span class="publication__badge publication__badge--technical-report">{{ post.venue }}</span>,
+              {% else %}
+                {{ post.venue }},
+              {% endif %}
               {% if post.date %}
                 {% assign date_parts = post.date | split: "-" %}
                 {% if date_parts.size == 1 %}
