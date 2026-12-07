@@ -63,8 +63,8 @@ Selected Awards in Film
 Teaching Experience
 ======
 
-* **2026 SIGGRAPH Asia — Course Presenter**
-  * AI for Creative Visual Content Generation, Editing and Understanding
-
 * **2026 Fall — Teaching Assistant**
   * AMCC 6500H: World Models for Machine Creativity and Embodied AI
+
+* **2026 SIGGRAPH Asia — Course Presenter**
+  * AI for Creative Visual Content Generation, Editing and Understanding
