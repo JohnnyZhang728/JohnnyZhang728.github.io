@@ -11,9 +11,32 @@ Hi! I'm a Ph.D. student at [The Hong Kong University of Science and Technology](
 
 Education
 ======
-* PhD in Artificial Intelligence, The Hong Kong University of Science and Technology, 09/2025 - present
-* MSc in Computer Science, The University of Hong Kong, 09/2022 - 12/2023
-* BEng in Computer Science and Technology, Wuhan University, 09/2018 - 06/2022
+<div class="education" role="list" aria-label="Education">
+  <div class="education__item" role="listitem">
+    <img class="education__logo" src="{{ '/images/education/hkust.png' | relative_url }}" alt="HKUST emblem" width="80" height="80">
+    <div class="education__details">
+      <p><strong>The Hong Kong University of Science and Technology</strong></p>
+      <p>2025.09 – Present</p>
+      <p>PhD in Artificial Intelligence</p>
+    </div>
+  </div>
+  <div class="education__item" role="listitem">
+    <img class="education__logo" src="{{ '/images/education/hku.png' | relative_url }}" alt="The University of Hong Kong shield" width="80" height="80">
+    <div class="education__details">
+      <p><strong>The University of Hong Kong</strong></p>
+      <p>2022.09 – 2023.12</p>
+      <p>MSc in Computer Science</p>
+    </div>
+  </div>
+  <div class="education__item" role="listitem">
+    <img class="education__logo" src="{{ '/images/education/whu.png' | relative_url }}" alt="Wuhan University emblem" width="80" height="80">
+    <div class="education__details">
+      <p><strong>Wuhan University</strong></p>
+      <p>2018.09 – 2022.06</p>
+      <p>BEng in Computer Science and Technology</p>
+    </div>
+  </div>
+</div>
 
 Internship
 ======
