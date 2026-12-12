@@ -13,7 +13,7 @@ Education
 ======
 <div class="education" role="list" aria-label="Education">
   <div class="education__item" role="listitem">
-    <img class="education__logo" src="{{ '/images/education/hkust.png' | relative_url }}" alt="HKUST emblem" width="80" height="80">
+    <img class="education__logo" src="{{ '/images/education/hkust-horizontal.svg' | relative_url }}" alt="HKUST logo" width="128" height="52">
     <div class="education__details">
       <p><strong>The Hong Kong University of Science and Technology</strong></p>
       <p>2025.09 – Present</p>
@@ -21,7 +21,7 @@ Education
     </div>
   </div>
   <div class="education__item" role="listitem">
-    <img class="education__logo" src="{{ '/images/education/hku.png' | relative_url }}" alt="The University of Hong Kong shield" width="80" height="80">
+    <img class="education__logo" src="{{ '/images/education/hku-horizontal.svg' | relative_url }}" alt="The University of Hong Kong logo" width="128" height="52">
     <div class="education__details">
       <p><strong>The University of Hong Kong</strong></p>
       <p>2022.09 – 2023.12</p>
@@ -29,7 +29,7 @@ Education
     </div>
   </div>
   <div class="education__item" role="listitem">
-    <img class="education__logo" src="{{ '/images/education/whu.png' | relative_url }}" alt="Wuhan University emblem" width="80" height="80">
+    <img class="education__logo" src="{{ '/images/education/whu-horizontal.png' | relative_url }}" alt="Wuhan University logo" width="128" height="52">
     <div class="education__details">
       <p><strong>Wuhan University</strong></p>
       <p>2018.09 – 2022.06</p>
