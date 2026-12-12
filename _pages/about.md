@@ -13,7 +13,7 @@ Education
 ======
 <div class="education" role="list" aria-label="Education">
   <div class="education__item" role="listitem">
-    <img class="education__logo" src="{{ '/images/education/hkust-horizontal.svg' | relative_url }}" alt="HKUST logo" width="128" height="52">
+    <img class="education__logo" src="{{ '/images/education/hkust-horizontal-color.svg' | relative_url }}" alt="HKUST logo" width="128" height="52">
     <div class="education__details">
       <p><strong>The Hong Kong University of Science and Technology</strong></p>
       <p>2025.09 – Present</p>
