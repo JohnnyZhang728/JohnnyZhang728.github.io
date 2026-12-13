@@ -1,6 +1,7 @@
 ---
 title: "ClayBench: Evaluating Text-to-Clay-to-Video Generation"
 collection: publications
+contribution: collaboration
 category: manuscripts
 publication_order: 2
 permalink: /publications/ClayBench

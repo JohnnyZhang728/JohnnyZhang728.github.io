@@ -17,26 +17,23 @@ author_profile: true
 {% assign other_publications = site.publications | where_exp: "publication", "publication.publication_order == nil" | reverse %}
 {% assign ordered_publications = pinned_publications | concat: other_publications %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in ordered_publications %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        {% comment %}<h2>{{ category[1].title }}</h2><hr />{% endcomment %}
-        {% assign title_shown = true %}
-      {% endunless %}
+{% assign core_publications = ordered_publications | where: "contribution", "core" %}
+{% assign collaboration_publications = ordered_publications | where_exp: "publication", "publication.contribution != 'core'" %}
+
+{% if core_publications.size > 0 %}
+  <section class="publication-group" aria-labelledby="core-contribution">
+    <h2 class="publication-group__title" id="core-contribution">Core Contribution</h2>
+    {% for post in core_publications %}
       {% include archive-single-publication.html %}
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in ordered_publications %}
-    {% include archive-single-publication.html %}
-  {% endfor %}
+  </section>
 {% endif %}
 
-
-
+{% if collaboration_publications.size > 0 %}
+  <section class="publication-group" aria-labelledby="collaboration-contribution">
+    <h2 class="publication-group__title" id="collaboration-contribution">Collaboration Contribution</h2>
+    {% for post in collaboration_publications %}
+      {% include archive-single-publication.html %}
+    {% endfor %}
+  </section>
+{% endif %}

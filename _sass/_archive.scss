@@ -265,6 +265,13 @@
    Publication layout
    ========================================================================== */
 
+.publication-group__title {
+  margin: 1.5em 0 1em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid $border-color;
+  font-size: 1.25em;
+}
+
 .archive__item--publication {
   margin-bottom: 2em;
   padding-bottom: 2em;

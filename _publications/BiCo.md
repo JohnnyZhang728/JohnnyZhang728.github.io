@@ -1,6 +1,7 @@
 ---
 title: "Composing Concepts from Images and Videos via Concept-prompt Binding"
 collection: publications
+contribution: core
 category: conferences  # 或 manuscripts, books
 link: https://refkxh.github.io/BiCo_Webpage/  # 论文的网页链接（可选）
 paperurl: 'https://arxiv.org/abs/2512.09824'

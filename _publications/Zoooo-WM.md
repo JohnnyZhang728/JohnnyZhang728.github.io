@@ -1,6 +1,7 @@
 ---
 title: "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
 collection: publications
+contribution: core
 category: manuscripts
 publication_order: 1
 permalink: /publications/Zoooo-WM

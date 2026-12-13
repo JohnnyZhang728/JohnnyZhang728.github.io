@@ -1,6 +1,7 @@
 ---
 title: "SPPNet: A Single-Point Prompt Network for Nuclei Image Segmentation"
 collection: publications
+contribution: collaboration
 category: conferences
 permalink: /publications/SPPNET
 date: 2023-10-10
