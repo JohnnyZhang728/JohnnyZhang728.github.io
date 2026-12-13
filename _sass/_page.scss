@@ -402,11 +402,13 @@
 
 
 /* Education */
-.education {
+.education,
+.internship {
   margin-top: 1.25em;
 }
 
-.education__item {
+.education__item,
+.internship__item {
   display: grid;
   grid-template-columns: 112px minmax(0, 1fr);
   align-items: center;
@@ -419,7 +421,8 @@
   }
 }
 
-.education__logo {
+.education__logo,
+.internship__logo {
   display: block;
   box-sizing: border-box;
   width: 100%;
@@ -435,7 +438,16 @@
   }
 }
 
-.education__details p {
+.education__details p,
+.internship__details p {
   margin: 0;
   line-height: 1.6;
+}
+
+.internship__item {
+  align-items: start;
+}
+
+.internship__logo--zoooo {
+  object-fit: cover;
 }

@@ -40,17 +40,34 @@ Education
 
 Internship
 ======
-* 09/2026 - present: Research Internship
-  * [Zoooo Team, Banana Lab](https://zoooo.ai/)
-  * Duties included: Research on Social World Models. Developed [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM).
-* 01/2025 - 08/2025: Remote Research Internship
-  * VVAI Lab, [Texas A&M University](https://www.tamu.edu/)
-  * Supervisor: Prof. [Wai Tong](https://wtong2017.github.io/)
-  * Duties included: Developed an AI-driven system to generate real-time American Sign Language during concerts, providing accessibility to Deaf and hard-of-hearing audiences.
-* 10/2023 - 08/2024: Research Assistant
-  * Metaverse Innovation Lab, [The University of Hong Kong](https://www.hku.hk/)
-  * Supervisor: Dr. [Loretta Choi](https://i.cs.hku.hk/~ykchoi/)
-  * Duties included: Worked on two projects, one was a Drone-to-Drone Tracking Project, and the other was a 3D Reconstruction Project.
+<div class="internship" role="list" aria-label="Internship">
+  <div class="internship__item" role="listitem">
+    <img class="internship__logo internship__logo--zoooo" src="{{ '/images/internship/zoooo.png' | relative_url }}" alt="Zoooo by Banana Lab logo" width="192" height="72">
+    <div class="internship__details">
+      <p><strong>09/2026 - present: Research Internship</strong></p>
+      <p><a href="https://zoooo.ai/">Zoooo Team, Banana Lab</a></p>
+      <p>Duties included: Research on Social World Models. Developed <a href="https://research.zoooo.ai/Zoooo-WM">Zoooo-WM</a>.</p>
+    </div>
+  </div>
+  <div class="internship__item" role="listitem">
+    <img class="internship__logo" src="{{ '/images/internship/tamu.svg' | relative_url }}" alt="Texas A&amp;M University logo" width="192" height="72">
+    <div class="internship__details">
+      <p><strong>01/2025 - 08/2025: Remote Research Internship</strong></p>
+      <p>VVAI Lab, <a href="https://www.tamu.edu/">Texas A&amp;M University</a></p>
+      <p>Supervisor: Prof. <a href="https://wtong2017.github.io/">Wai Tong</a></p>
+      <p>Duties included: Developed an AI-driven system to generate real-time American Sign Language during concerts, providing accessibility to Deaf and hard-of-hearing audiences.</p>
+    </div>
+  </div>
+  <div class="internship__item" role="listitem">
+    <img class="internship__logo" src="{{ '/images/education/hku-horizontal.svg' | relative_url }}" alt="The University of Hong Kong logo" width="192" height="72">
+    <div class="internship__details">
+      <p><strong>10/2023 - 08/2024: Research Assistant</strong></p>
+      <p>Metaverse Innovation Lab, <a href="https://www.hku.hk/">The University of Hong Kong</a></p>
+      <p>Supervisor: Dr. <a href="https://i.cs.hku.hk/~ykchoi/">Loretta Choi</a></p>
+      <p>Duties included: Worked on two projects, one was a Drone-to-Drone Tracking Project, and the other was a 3D Reconstruction Project.</p>
+    </div>
+  </div>
+</div>
 
 
 Activities
