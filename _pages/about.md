@@ -63,7 +63,7 @@ Internship
     <div class="internship__details">
       <p><strong>10/2023 - 08/2024: Research Assistant</strong></p>
       <p>Metaverse Innovation Lab, <a href="https://www.hku.hk/">The University of Hong Kong</a></p>
-      <p>Supervisor: Dr. <a href="https://i.cs.hku.hk/~ykchoi/">Loretta Choi</a></p>
+      <p>Supervisor: Dr. <a href="https://www.cs.hku.hk/people/academic-staff/ykchoi/">Loretta Choi</a></p>
       <p>Duties included: Worked on two projects, one was a Drone-to-Drone Tracking Project, and the other was a 3D Reconstruction Project.</p>
     </div>
   </div>
@@ -106,6 +106,7 @@ Teaching Experience
 
 * **2026 Fall — Teaching Assistant, HKUST**
   * AMCC 6500H: World Models for Machine Creativity and Embodied AI
+  * Course Instructor: Prof. [Fangneng Zhan](https://fnzhan.com/)
 
 * **2026 SIGGRAPH Asia — Course Presenter**
   * AI for Creative Visual Content Generation, Editing and Understanding
