@@ -53,7 +53,7 @@ Internship
     <img class="internship__logo" src="{{ '/images/internship/tamu-horizontal.svg' | relative_url }}" alt="Texas A&amp;M University logo" width="192" height="72">
     <div class="internship__details">
       <p><strong>01/2025 - 08/2025: Remote Research Internship</strong></p>
-      <p><a href="https://vvai-lab.github.io/">VVAI Lab</a>, Texas A&amp;M University</p>
+      <p><a href="https://vvai-lab.github.io/">VVAI Lab</a>, <a href="https://www.tamu.edu/">Texas A&amp;M University</a></p>
       <p>Supervisor: Prof. <a href="https://wtong2017.github.io/">Wai Tong</a></p>
       <p>Duties included: Developed an AI-driven system to generate real-time American Sign Language during concerts, providing accessibility to Deaf and hard-of-hearing audiences.</p>
     </div>
@@ -62,7 +62,7 @@ Internship
     <img class="internship__logo" src="{{ '/images/education/hku-horizontal.svg' | relative_url }}" alt="The University of Hong Kong logo" width="192" height="72">
     <div class="internship__details">
       <p><strong>10/2023 - 08/2024: Research Assistant</strong></p>
-      <p>Metaverse Innovation Lab, The University of Hong Kong</p>
+      <p>Metaverse Innovation Lab, <a href="https://www.hku.hk/">The University of Hong Kong</a></p>
       <p>Supervisor: Dr. <a href="https://www.cs.hku.hk/people/academic-staff/ykchoi/">Loretta Choi</a></p>
       <p>Duties included: Worked on two projects, one was a Drone-to-Drone Tracking Project, and the other was a 3D Reconstruction Project.</p>
     </div>
