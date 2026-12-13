@@ -50,7 +50,7 @@ Internship
     </div>
   </div>
   <div class="internship__item" role="listitem">
-    <img class="internship__logo" src="{{ '/images/internship/tamu.svg' | relative_url }}" alt="Texas A&amp;M University logo" width="192" height="72">
+    <img class="internship__logo" src="{{ '/images/internship/tamu-horizontal.svg' | relative_url }}" alt="Texas A&amp;M University logo" width="192" height="72">
     <div class="internship__details">
       <p><strong>01/2025 - 08/2025: Remote Research Internship</strong></p>
       <p>VVAI Lab, <a href="https://www.tamu.edu/">Texas A&amp;M University</a></p>
