@@ -12,8 +12,8 @@ paperurl: 'https://arxiv.org/abs/2611.35062'
 link: 'https://zoooo.ai/research/zoooo-wm'
 research_topics:
   - World Models
-  - Agent-Based Social Simulation
-  - Generative Rendering
+  - Agent Social Simulation
+  - Generative Renderer
 header:
   teaser: teaser_zoooo_wm.webp
 ---
