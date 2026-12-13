@@ -68,6 +68,14 @@
           </p>
         {% endif %}
 
+        {% if post.research_topics.size > 0 %}
+          <div class="publication__topics" role="list" aria-label="Research areas">
+            {% for topic in post.research_topics %}
+              <span class="publication__topic" role="listitem">{{ topic | escape }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+
         {% if post.excerpt %}
           <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
         {% endif %}

@@ -363,6 +363,23 @@
   color: #173b6c;
 }
 
+.publication__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.65em;
+}
+
+.publication__topic {
+  padding: 0.2em 0.7em;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.75em;
+  line-height: 1.5;
+}
+
 .publication__buttons {
   margin-top: 1em;
   display: flex;
