@@ -13,7 +13,7 @@ authors: 'Xianghao Kong, Zeyu Zhang, Yuwei Guo, Zhuoran Zhao, Songchun Zhang, An
 research_topics:
   - Video Diffusion
   - Controllable Generation
-  - Creative Generation
+  - Creative AI
 header:
   teaser: teaser_bico.jpg  # 图片文件名（放在images目录下，可选）
 ---
