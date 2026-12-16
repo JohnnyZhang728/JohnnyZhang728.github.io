@@ -46,6 +46,7 @@ Internship
     <div class="internship__details">
       <p><strong>08/2026 - present: Research Internship</strong></p>
       <p><a href="https://zoooo.ai/">Zoooo Team, Banana Lab</a></p>
+      <p>Position: Algorithm Team Lead</p>
       <p>Duties included: Research on Social World Models. Developed <a href="https://research.zoooo.ai/Zoooo-WM">Zoooo-WM</a>.</p>
     </div>
   </div>
