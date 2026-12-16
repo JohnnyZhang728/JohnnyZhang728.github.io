@@ -44,9 +44,8 @@ Internship
   <div class="internship__item" role="listitem">
     <img class="internship__logo internship__logo--zoooo" src="{{ '/images/internship/zoooo.png' | relative_url }}" alt="Zoooo by Banana Lab logo" width="192" height="72">
     <div class="internship__details">
-      <p><strong>08/2026 - present: Research Internship</strong></p>
+      <p><strong>08/2026 - present: Algorithm Team Lead</strong></p>
       <p><a href="https://zoooo.ai/">Zoooo Team, Banana Lab</a></p>
-      <p>Position: Algorithm Team Lead</p>
       <p>Duties included: Research on Social World Models. Developed <a href="https://research.zoooo.ai/Zoooo-WM">Zoooo-WM</a>.</p>
     </div>
   </div>
